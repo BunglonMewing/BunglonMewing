@@ -1,5 +1,5 @@
 {
- "key": "d29581aa",
+ "key": "d21febeb",
  "stars": 3,
  "contributions": 196,
  "repos": 56,
@@ -118,9 +118,13 @@
    {
     "c": 3,
     "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
     "today": true
    },
-   null,
    null,
    null,
    null,
